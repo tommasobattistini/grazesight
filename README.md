@@ -124,7 +124,7 @@ Some design choices worth documenting for their impact on system quality:
 
 ## Roadmap
 
-- **23 2026**: formal pilot with Romagnola ranchers, field-side validation, structured feedback collection
+- **Q3 2026**: formal pilot with Romagnola ranchers, field-side validation, structured feedback collection
 - **Q3 2026**: extension to management logic "mowing suspends critical state" for annual crops
 - **Q4 2026**: v1.4 retraining with complete 2026 data, paper for MDPI Remote Sensing
 - **Q1 2027**: blue ocean evaluation (carbon farming monitoring, meat quality, genetic phenotyping)
@@ -138,7 +138,7 @@ Some design choices worth documenting for their impact on system quality:
 
 ## Context
 
-Project developed by **Tommaso Battistini** as part of a career transition from Retail Allocation Supervisor / Data Scientist toward management of an extensive Romagnola cattle ranch in the Italian Apennines. It is the first pillar of a broader PLF roadmap that also includes NightSight (computer vision for nighttime predator detection) and stereoscopic vision for live weight estimation.
+Project developed by **Tommaso Battistini** as part of an extensive research on management innovation of an extensive Romagnola cattle ranch in the Italian Apennines. It is the first pillar of a broader PLF roadmap.
 
 ---
 
