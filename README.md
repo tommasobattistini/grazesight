@@ -1,11 +1,12 @@
+<p align="center">
+  <img src="assets/grazesight-logo.png" alt="GrazeSight" width="320">
+</p>
+
 # GrazeSight
 
 **Precision Livestock Farming for an extensive Romagnola cattle ranch in the Italian Northern Apennines.**
 
 End-to-end operational decision-support system for mountain pastures: satellite remote sensing, machine learning with conformal calibration, automatic detection of grazing events, within-field zone mapping and a mobile-first Progressive Web App for the rancher.
-
-🔗 **Live app**: [tommasobattistini.github.io/grazesight-pilot](https://tommasobattistini.github.io/grazesight-pilot/)
-🔗 **Open data**: [github.com/tommasobattistini/pascoli-data](https://github.com/tommasobattistini/pascoli-data)
 
 ---
 
