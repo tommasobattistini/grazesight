@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/grazesight-logo.png" alt="GrazeSight" width="320">
+  <img src="assets/GrazeSight_logo.png" alt="GrazeSight" width="320">
 </p>
 
 # GrazeSight
